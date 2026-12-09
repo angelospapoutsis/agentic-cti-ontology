@@ -4,8 +4,8 @@
 An LLM pipeline turns each text into a validated STIX 2.1 bundle. A small agentic layer then correlates the
 bundles and grows a knowledge graph, a taxonomy and OWL ontologies from them, one bundle at a time.
 
-This repository presents the design, the decisions and the measured results of a research prototype (2026).
-The source code is not published.
+This repository presents the design, the decisions and the measured results of a research prototype.
+
 
 ## At a glance
 
@@ -15,7 +15,7 @@ The source code is not published.
 | CTI extraction | Local LLM (Mistral-Small-3.2-24B, served with llama.cpp) followed by a 7-stage validation layer |
 | Output of the pipeline | One STIX 2.1 bundle per text, enriched with MITRE ATT&CK techniques and mitigations |
 | Agentic layer | LangGraph: one orchestrator, two agents |
-| Correlation | Embedding similarity between texts. No LLM decides what is linked |
+| Correlation | Embedding similarity between texts. |
 | Knowledge built | Knowledge graph (353 nodes, 756 edges), taxonomy, global OWL ontology (9 classes, 6 relations), 5 group ontologies |
 | Observability | Every routing decision and agent step traced in Langfuse |
 | Quality checks | 32 automated tests; an independent evaluation batch of 30 CVEs |
@@ -83,5 +83,5 @@ Design decisions, limitations and next steps: [docs/lessons.md](docs/lessons.md)
 ## Technology
 
 Python · LangGraph · ChromaDB (all-MiniLM-L6-v2 embeddings) · STIX 2.1 and JSON Schema · OWL / RDF (rdflib) ·
-MITRE ATT&CK · llama.cpp with Mistral-Small-3.2-24B (GGUF, 64k context) on two 48 GB GPUs · Langfuse ·
+MITRE ATT&CK · llama.cpp with Mistral-Small-3.2-24B · Langfuse ·
 Jupyter (headless runs) · pytest
