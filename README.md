@@ -78,8 +78,6 @@ Full evaluation: [docs/evaluation.md](docs/evaluation.md).
 - **Knowledge representation:** STIX 2.1, OWL ontologies that grow from a day-0 schema, a provenance-aware
   knowledge graph, and export paths to Neo4j (Cypher) and GraphDB (SPARQL).
 
-Design decisions, limitations and next steps: [docs/lessons.md](docs/lessons.md).
-
 ## Technology
 
 Python · LangGraph · ChromaDB (all-MiniLM-L6-v2 embeddings) · STIX 2.1 and JSON Schema · OWL / RDF (rdflib) ·
