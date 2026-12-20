@@ -6,6 +6,10 @@ bundles and grows a knowledge graph, a taxonomy and OWL ontologies from them, on
 
 This repository presents the design, the decisions and the measured results of a research prototype.
 
+**Continued in Part 2: [Agentic CTI: from knowledge to detection](https://github.com/angelospapoutsis/agentic-cti-detection)**,
+which adds two agents: one builds an attack graph from a ten-step syntactic analysis of the text, one writes Sigma
+detection rules that must pass code checks.
+
 
 ## At a glance
 
